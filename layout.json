@@ -1,0 +1,90 @@
+{
+  "typography": {
+    "googleFonts": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600&display=swap",
+    "h1":         { "family": "'Playfair Display', serif", "weight": "900", "size": "clamp(2.4rem, 5.5vw, 3.8rem)" },
+    "h2":         { "family": "'Playfair Display', serif", "weight": "700", "size": "clamp(1.8rem, 3vw, 2.5rem)" },
+    "h3":         { "family": "'Playfair Display', serif", "weight": "700", "size": "1.05rem" },
+    "body":       { "family": "'Inter', sans-serif", "weight": "400" },
+    "subheading": { "family": "'Inter', sans-serif", "weight": "400" },
+    "eyebrow":    { "family": "'Inter', sans-serif", "weight": "600" },
+    "nav":        { "family": "'Inter', sans-serif", "weight": "500" },
+    "buttons":    { "family": "'Inter', sans-serif", "weight": "600" }
+  },
+
+  "colors": {
+    "primary":     "#1A6FA8",
+    "primaryDark": "#0D3D5E",
+    "accent":      "#4AB3E8",
+    "accentLight": "#DAEEF9",
+    "secondary":   "#E07B39",
+    "bgLight":     "#F3FAFF",
+    "bgMid":       "#E4F3FB",
+    "text":        "#0D2B40",
+    "textMuted":   "#4A7499"
+  },
+
+  "sections": {
+    "hero": {
+      "background": "#0D3D5E",
+      "color":      "#ffffff"
+    },
+    "what": {
+      "background": "#F3FAFF",
+      "color":      "#0D2B40",
+      "top":    "5rem",
+      "bottom": "5rem"
+    },
+    "why": {
+      "background": "#0D3D5E",
+      "color":      "#ffffff",
+      "top":    "5rem",
+      "bottom": "5rem"
+    },
+    "pricing": {
+      "background": "#E4F3FB",
+      "color":      "#0D2B40",
+      "top":    "5rem",
+      "bottom": "5rem"
+    },
+    "coverage": {
+      "background": "#F3FAFF",
+      "color":      "#0D2B40",
+      "top":    "5rem",
+      "bottom": "5rem"
+    },
+    "how": {
+      "background": "#ffffff",
+      "color":      "#0D2B40",
+      "top":    "5rem",
+      "bottom": "5rem"
+    },
+    "industries": {
+      "background": "#0D3D5E",
+      "color":      "#ffffff",
+      "top":    "5rem",
+      "bottom": "5rem"
+    },
+    "faq": {
+      "background": "#F3FAFF",
+      "color":      "#0D2B40",
+      "top":    "5rem",
+      "bottom": "5rem"
+    },
+    "contact": {
+      "background": "#E4F3FB",
+      "color":      "#0D2B40",
+      "top":    "5rem",
+      "bottom": "5rem"
+    },
+    "ctaBanner": {
+      "background": "#0D3D5E",
+      "color":      "#ffffff"
+    },
+    "footer": {
+      "background": "#0D2B40",
+      "color":      "#ffffff",
+      "top":    "2.5rem",
+      "bottom": "2.5rem"
+    }
+  }
+}

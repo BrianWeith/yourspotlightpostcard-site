@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Your Spotlight Postcard | Local Direct Mail Advertising",
+    "description": "Your Spotlight Postcard delivers oversized 9×12 co-op postcards directly to households across Cook, Lake, and McHenry counties. Affordable, targeted local advertising for businesses.",
+    "domain": "yourspotlightpostcard.com"
+  },
+
+  "nav": {
+    "brand": "Your Spotlight Postcard",
+    "tagline": "Local Direct Mail Advertising",
+    "links": [
+      { "label": "How It Works", "href": "#how-it-works" },
+      { "label": "Pricing",      "href": "#pricing" },
+      { "label": "Coverage",     "href": "#coverage" },
+      { "label": "FAQ",          "href": "#faq" }
+    ],
+    "cta": { "label": "Contact Us", "href": "#contact" }
+  },
+
+  "hero": {
+    "eyebrow": "Cook · Lake · McHenry Counties, Illinois",
+    "heading": "Get Your Business in <em>Every Mailbox</em> in Your Neighborhood",
+    "subheading": "Your Spotlight Postcard delivers a massive 9×12\" postcard directly to thousands of local homes — and your business is the only one of its kind on it.",
+    "ctas": [
+      { "label": "Get In Touch",      "href": "#contact",      "style": "primary" },
+      { "label": "See How It Works",  "href": "#how-it-works", "style": "outline" }
+    ],
+    "stats": [
+      { "num": "9×12\"", "label": "Oversized Postcard" },
+      { "num": "1",      "label": "Business Per Category" },
+      { "num": "3",      "label": "Counties Covered" },
+      { "num": "100%",   "label": "USPS Delivered" }
+    ]
+  },
+
+  "what": {
+    "label": "What Is It?",
+    "heading": "Premium Co-Op Direct Mail That Gets Noticed",
+    "paragraphs": [
+      "Your Spotlight Postcard is a co-op advertising program that puts multiple local, non-competing businesses together on one oversized postcard — then mails it directly to thousands of households in your community.",
+      "Because the mailing cost is shared, each participating business gets powerful, targeted exposure at a fraction of what solo direct mail would cost. And unlike coupon packs or flimsy inserts, our 9×12\" postcard is the biggest thing in the mailbox that day.",
+      "Best of all, <strong>your business is the only one in your category</strong> on every card. No competitors. No noise. Just you, front and center."
+    ]
+  },
+
+  "why": {
+    "label": "Why It Works",
+    "heading": "Built for Local Businesses That Want Real Results",
+    "subheading": "Direct mail has one of the highest open rates of any advertising channel — and our format takes it a step further.",
+    "cards": [
+      { "icon": "🚫", "heading": "No Competitors Allowed",    "body": "Your business is the only one in its category on every mailing. Reserve your spot before a competitor does." },
+      { "icon": "📬", "heading": "Biggest Mail of the Day",   "body": "At 9×12 inches, our postcard stands out from everything else in the mailbox — impossible to ignore." },
+      { "icon": "💰", "heading": "Shared Cost, Full Exposure","body": "Split the cost of postage and printing with other non-competing businesses. Premium reach at an affordable price." },
+      { "icon": "🏡", "heading": "Targeted Local Reach",      "body": "Delivered directly to homeowners in Cook, Lake, and McHenry counties — your exact customer base." },
+      { "icon": "✨", "heading": "Premium Print Quality",     "body": "Full-color, 14pt card stock with UV gloss coating. Your ad looks professional and lasts long after delivery." },
+      { "icon": "📋", "heading": "We Handle Everything",      "body": "From printing to postage and USPS delivery, we take care of the entire process so you don't have to." }
+    ]
+  },
+
+  "pricing": {
+    "label": "Ad Sizes & Pricing",
+    "heading": "Simple, Transparent Pricing",
+    "subheading": "Choose the ad size that fits your budget. Every slot is exclusive — one business per category, no exceptions.",
+    "slots": [
+      { "name": "Coupon", "size": "2.8\" × 0.8\"", "price": "$130" },
+      { "name": "Small",  "size": "2.8\" × 1.8\"", "price": "$275" },
+      { "name": "Medium", "size": "2.8\" × 3.5\"", "price": "$500", "popular": true },
+      { "name": "Large",  "size": "5.8\" × 3.5\"", "price": "$900" }
+    ],
+    "note": "Pricing is per mailing. Contact us to discuss routes and mailing frequency."
+  },
+
+  "coverage": {
+    "label": "Service Area",
+    "heading": "Covering the Communities Around Chicago",
+    "subheading": "We deliver to households throughout three Illinois counties, putting your business in front of the neighbors most likely to become your customers.",
+    "counties": [
+      { "icon": "🏙️", "name": "Cook County",    "detail": "Chicago suburbs & surrounding communities" },
+      { "icon": "🌊", "name": "Lake County",    "detail": "North Shore communities & lakefront towns" },
+      { "icon": "🌾", "name": "McHenry County", "detail": "Northwest suburbs & growing communities" }
+    ]
+  },
+
+  "how": {
+    "label": "Simple Process",
+    "heading": "From First Call to Mailbox in a Few Weeks",
+    "steps": [
+      { "heading": "Reach Out",          "body": "Give us a call or send a message. We'll talk through your goals and find the right spot for your business on the next mailing." },
+      { "heading": "Reserve Your Category", "body": "We lock in your business as the exclusive advertiser in your category. No competitor can take your spot once it's reserved." },
+      { "heading": "Submit Your Ad",     "body": "Send us your logo, contact information, and a description of your services and any promotions you'd like to feature." },
+      { "heading": "We Print & Mail It", "body": "We take care of printing, postage, and USPS delivery to thousands of local homes. You sit back and wait for the calls." }
+    ]
+  },
+
+  "industries": {
+    "label": "Who We Work With",
+    "heading": "Great For a Wide Range of Local Businesses",
+    "subheading": "Any local business that serves homeowners is a great fit — and every category is exclusive.",
+    "tags": [
+      "HVAC", "Roofing", "Landscaping & Lawn Care", "Restaurants & Dining",
+      "Dental & Orthodontics", "Real Estate", "Plumbing", "Pest Control",
+      "Home Remodeling", "Veterinary", "Fitness & Wellness", "Auto Services",
+      "Insurance", "Chiropractic & Physical Therapy", "Solar", "Painting",
+      "Pool Services", "Cleaning Services", "Flooring", "And Many More"
+    ]
+  },
+
+  "faq": {
+    "label": "Common Questions",
+    "heading": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "What exactly is a co-op postcard?",
+        "a": "A co-op postcard is a shared mailing where several non-competing local businesses appear together on one large postcard. Because the cost of printing and postage is split among participants, each business enjoys broad local exposure at a much lower cost than a solo direct mail campaign."
+      },
+      {
+        "q": "How many homes does the postcard reach?",
+        "a": "Reach varies by mailing route and area. Contact us to discuss the specific neighborhoods and household counts available in your target zone across Cook, Lake, and McHenry counties."
+      },
+      {
+        "q": "What does \"one business per category\" mean?",
+        "a": "Every category — HVAC, dentist, landscaping, etc. — is exclusive to one advertiser per mailing. Once your spot is reserved, no competitor in your category can advertise on the same card. Your ad stands alone as the go-to option for your service in the neighborhood."
+      },
+      {
+        "q": "What do I need to provide for my ad?",
+        "a": "Just your logo, contact information, a short description of your services, and any offer or promotion you'd like to feature."
+      },
+      {
+        "q": "How much does it cost?",
+        "a": "We offer four ad sizes ranging from $130 to $900 per mailing. Reach out and we'll walk you through the options — there's no pressure, just a straight conversation about what makes sense for your business."
+      },
+      {
+        "q": "How do I get started?",
+        "a": "Just reach out using the form below, or give us a call. We'll take it from there — no commitment required to have a conversation."
+      }
+    ]
+  },
+
+  "contact": {
+    "label": "Let's Talk",
+    "heading": "Ready to Reach Your Neighborhood?",
+    "body": "We'd love to learn about your business and find out if there's an open spot in your category. No hard sell — just a real conversation about whether this is a good fit.",
+    "phone": { "display": "773-203-8344",      "href": "tel:+17732038344" },
+    "email": { "display": "jenn.weith@gmail.com", "href": "mailto:jenn.weith@gmail.com" },
+    "form": {
+      "heading": "Send Us a Message",
+      "fields": [
+        { "id": "name",     "label": "Your Name",         "type": "text",     "placeholder": "Jane Smith",              "required": true  },
+        { "id": "business", "label": "Business Name",     "type": "text",     "placeholder": "Smith HVAC & Cooling",    "required": true  },
+        { "id": "phone",    "label": "Phone Number",      "type": "tel",      "placeholder": "(847) 555-1234",          "required": false },
+        { "id": "email",    "label": "Email Address",     "type": "email",    "placeholder": "jane@smithhvac.com",      "required": true  },
+        { "id": "category", "label": "Business Category", "type": "text",     "placeholder": "e.g. HVAC, Landscaping…", "required": false },
+        { "id": "message",  "label": "Anything Else?",   "type": "textarea", "placeholder": "Tell us about your business or any questions you have...", "required": false }
+      ],
+      "submit": "Send My Message",
+      "note": "We typically respond within one business day."
+    }
+  },
+
+  "ctaBanner": {
+    "heading": "Your Category May Still Be Available",
+    "body": "Spots are limited and exclusive. Reach out today before a competitor in your area takes yours.",
+    "cta": { "label": "Claim Your Spot", "href": "#contact" }
+  },
+
+  "footer": {
+    "brand": "Your Spotlight Postcard",
+    "links": [
+      { "label": "How It Works", "href": "#how-it-works" },
+      { "label": "Pricing",      "href": "#pricing" },
+      { "label": "Coverage",     "href": "#coverage" },
+      { "label": "FAQ",          "href": "#faq" },
+      { "label": "Contact",      "href": "#contact" }
+    ],
+    "copyright": "© 2026 Your Spotlight Postcard. All rights reserved."
+  }
+}

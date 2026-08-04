@@ -1,0 +1,8 @@
+name = "yourspotlightpostcard-site"
+compatibility_date = "2025-01-01"
+
+[assets]
+directory = "."
+
+[env.dev]
+name = "yourspotlightpostcard-site-dev"
