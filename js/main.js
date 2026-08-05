@@ -2,7 +2,7 @@
    main.js — loads content.json + layout.json and renders the site
    ============================================================ */
 
-async function init() {
+async function init() {  // returns a Promise (async fns always do)
   try {
     const [content, layout] = await Promise.all([
       fetch('content.json').then(r => r.json()),
@@ -404,5 +404,49 @@ function renderFooter(data) {
   `;
 }
 
+/* ── Contact form submission ─────────────────────────────── */
+
+const WEB3FORMS_KEY = '510ed8ac-b1f7-46ae-ae54-0eac7a43821d';
+
+async function handleFormSubmit(e) {
+  e.preventDefault();
+  const form = e.target;
+  const btn  = form.querySelector('button[type="submit"]');
+
+  btn.disabled    = true;
+  btn.textContent = 'Sending…';
+
+  const data = new FormData(form);
+  data.append('access_key', WEB3FORMS_KEY);
+  data.append('subject',    'New inquiry — Your Spotlight Postcard website');
+  data.append('from_name',  'Your Spotlight Postcard Site');
+
+  try {
+    const res  = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: data });
+    const json = await res.json();
+    if (json.success) {
+      form.innerHTML = `
+        <p class="form-success">
+          Thanks — we'll be in touch within one business day!
+        </p>`;
+    } else {
+      throw new Error(json.message);
+    }
+  } catch (err) {
+    btn.disabled    = false;
+    btn.textContent = 'Send My Message';
+    let errEl = form.querySelector('.form-error');
+    if (!errEl) {
+      errEl = Object.assign(document.createElement('p'), { className: 'form-error' });
+      form.appendChild(errEl);
+    }
+    errEl.textContent = 'Something went wrong. Please try again or call us directly.';
+    console.error('Form error:', err);
+  }
+}
+
 /* ── Run ─────────────────────────────────────────────────── */
-init();
+init().then(() => {
+  const form = document.querySelector('#contact form');
+  if (form) form.addEventListener('submit', handleFormSubmit);
+});

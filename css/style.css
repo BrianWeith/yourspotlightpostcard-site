@@ -619,6 +619,25 @@ details[open] .faq-icon { transform: rotate(45deg); background: var(--color-acce
 .form-submit .btn { width: 100%; padding: 1rem; font-size: 1.05rem; }
 .form-note { text-align: center; font-size: 0.8rem; color: var(--color-text-muted); margin-top: 0.75rem; }
 
+/* ── FORM STATES ── */
+.form-success {
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-primary-dark);
+  background: var(--color-bg-mid);
+  border-radius: 8px;
+  border: 2px solid var(--color-accent);
+}
+
+.form-error {
+  margin-top: 0.75rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #c0392b;
+}
+
 /* ── CTA BANNER ── */
 #cta-banner { padding: 4rem 0; text-align: center; }
 #cta-banner h2 { color: #fff; margin-bottom: 0.75rem; }
